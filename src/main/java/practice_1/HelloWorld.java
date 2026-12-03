@@ -1,3 +1,5 @@
+package practice_1;
+
 public class HelloWorld { // объявление класса
 //поля
     static int a = 1;

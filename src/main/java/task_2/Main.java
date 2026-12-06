@@ -7,6 +7,7 @@ public class Main {
         Item dress = new Clothes("Платье", 5000, 3);
 
         Manager kostya = new Manager();
+
         kostya.manage(muq);
         kostya.manage(microphone);
         kostya.manage(dress);

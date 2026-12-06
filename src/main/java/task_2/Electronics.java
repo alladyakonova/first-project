@@ -13,7 +13,8 @@ public class Electronics extends Item {
         return guarantee;
     }
 
-@Override
+
+    @Override
     public void print() {
         super.print();
         System.out.println(", гарантия " + this.guarantee + " года");
